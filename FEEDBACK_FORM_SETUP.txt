@@ -1,0 +1,15 @@
+GAD360 FEEDBACK AND ENHANCEMENT FORM
+
+Description: This voluntary form helps improve GAD360. Do not provide names, contact details, allegations, private incident details or information about identifiable learners or personnel. Feedback is for platform quality improvement, not incident reporting or formal baseline research. Add the approved data controller contact and retention notice before launch.
+
+1. Organization type (Choice): School/DepEd; LGU/government agency; Private organization; Community/civil society; Other/prefer not to say.
+2. Feature reviewed (Choice): Learn; Train; Templates; Studio; FGD & Activities; Protect; Library; Overall experience.
+3. Rate usefulness (Rating 1–5): 1 Not useful; 5 Very useful.
+4. Rate ease of use (Rating 1–5): 1 Very difficult; 5 Very easy.
+5. Rate relevance (Rating 1–5): 1 Not relevant; 5 Very relevant.
+6. What worked well? (Long text, optional)
+7. What should be improved? (Long text, optional)
+8. What topics or resources should be added? (Long text, optional)
+9. Would you consider using/adapting GAD360 in your organization? (Choice: Yes; Maybe; No; Not sure). Interest does not equal actual adoption.
+
+Setup: Create New Form; disable Record name/email where permitted; review audience and institutional privacy settings; test in private browser. Copy the actual response link, not edit link. Paste it inside the quotes of feedbackFormUrl in config.js and commit. Verify the button opens the response form on GitHub Pages. Keep data access limited to authorized staff and report aggregate results.
