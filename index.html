@@ -1,2 +1,23 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#32204f"><title>GAD360 | ARISE for Equality</title><link rel="stylesheet" href="style.css"></head><body>
-<a class="skip" href="#main">Skip to content</a><header class="header"><a class="brand" href="#home"><img class="school-logo" src="assets/linasin-logo.png" alt="Linasin Elementary School logo"><span>GAD<span class="accent">360</span><small>ARISE FOR EQUALITY</small></span></a><div class="header-right"><span id="orgLabel"></span></div></header><main id="main" tabindex="-1"></main><footer><div><strong>GAD360</strong> · An initiative of <span id="footerOrg"></span></div></footer><script src="config.js"></script><script src="content/learn.js"></script><script src="content/train.js"></script><script src="content/studio.js"></script><script src="content/templates.js"></script><script src="content/connect.js"></script><script src="app.js"></script></body></html>
+<a class="skip" href="#main">Skip to content</a><header class="header"><a class="brand" href="#home"><img class="school-logo" src="assets/linasin-logo.png" alt="Linasin Elementary School logo"><span>GAD<span class="accent">360</span><small>ARISE FOR EQUALITY</small></span></a><div class="header-right"><span id="orgLabel"></span></div></header><main id="main" tabindex="-1"></main><footer><div><strong>GAD360</strong> · An initiative of <span id="footerOrg"></span></div></footer><script src="config.js"></script><script src="content/learn.js"></script><script src="content/train.js"></script><script src="content/studio.js"></script><script src="content/templates.js"></script><script src="content/connect.js"></script><!-- Route the existing Learn navigation to the expanded GAD360 modules. -->
+<script>
+(function () {
+  const learnPage = new URL('learn.html', document.baseURI).href;
+  const isLearn = hash => /^#\/?learn\/?$/i.test(hash);
+  function routeLearn() {
+    if (isLearn(location.hash)) location.replace(learnPage);
+  }
+  function updateLearnLinks() {
+    document.querySelectorAll('a[href]').forEach(link => {
+      const href = link.getAttribute('href');
+      if (isLearn(href)) link.setAttribute('href', 'learn.html');
+    });
+  }
+  window.addEventListener('hashchange', routeLearn);
+  routeLearn();
+  const observer = new MutationObserver(updateLearnLinks);
+  observer.observe(document.body, {childList: true, subtree: true});
+  document.addEventListener('DOMContentLoaded', updateLearnLinks);
+})();
+</script>
+<script src="app.js"></script></body></html>
